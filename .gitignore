@@ -1,0 +1,40 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Build directories
+/.next
+/dist
+/build
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# PostgreSQL data directory (if applicable)
+pgdata/
+
+# IDE and OS-specific files
+.idea/
+.vscode/
+
+# Temporary directories
+tmp/
+temp/
+
+# Ignore compiled TypeScript files
+*.tsbuildinfo
